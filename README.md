@@ -40,7 +40,6 @@ Brand names describe past project work. They do not imply endorsement.
 | Project | What it does |
 | --- | --- |
 | [OPERA Cloud community skill](https://github.com/austugal/opera-cloud-community-skill) | Unofficial, version-aware OPERA Cloud, OPERA 5 and OHIP reference skill for AI assistants, with a source-verification workflow |
-| [OC Practice · OPERA Cloud Reference Library](https://opera-cloud-practice.pages.dev/) | An independent hospitality technology reference library |
 | [Austugal Control](hospitality-control/) | Hotel workflow application with approvals, persistent state, scoped agent access and automated tests |
 | [Lantern Comms](https://github.com/austugal/lantern) | Mobile-first nearby messaging and field tools for teams working without internet access. Developer preview |
 | [SkillForge](https://github.com/austugal/skillforge) | Local-first desktop workflow recorder that turns screen evidence into reviewed agent skills. Developer preview |
@@ -50,6 +49,8 @@ Brand names describe past project work. They do not imply endorsement.
 | [OzPetOutings · Microsoft Apps](https://apps.microsoft.com/search/publisher?name=OzPetOutings&hl=en-US&gl=PT) | Browse my apps on the Microsoft Store |
 
 I value readable code, clear documentation, traceable sources and tools people can actually use. Project documentation distinguishes working features, experiments and future plans.
+
+**Austugal** is two words in one: Australia and Portugal, the two countries I call home.
 
 [LinkedIn](https://www.linkedin.com/in/tiagofitas76/) · [Public repositories](https://github.com/austugal?tab=repositories)
 
