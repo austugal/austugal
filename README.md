@@ -19,7 +19,7 @@ Hospitality technology is a core part of my background. I’ve worked with Oracl
 
 ## Selected work
 
-Hotel technology projects delivered across EMEA.
+A sample from many hotel technology implementations and migrations, delivered onsite and remotely across EMEA, Australia and New Zealand.
 
 | Brand | Country | Work |
 | --- | --- | --- |
