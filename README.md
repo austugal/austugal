@@ -40,6 +40,7 @@ Brand names describe past project work. They do not imply endorsement.
 | Project | What it does |
 | --- | --- |
 | [OPERA Cloud community skill](https://github.com/austugal/opera-cloud-community-skill) | Unofficial, version-aware OPERA Cloud, OPERA 5 and OHIP reference skill for AI assistants, with a source-verification workflow |
+| [Crosscheck](crosscheck/) | Compare two system exports in the browser and list what is missing, duplicated or different. Samples for hotels, retail and travel |
 | [Austugal Control](hospitality-control/) | Hotel workflow application with approvals, persistent state, scoped agent access and automated tests |
 | [Lantern Comms](https://github.com/austugal/lantern) | Mobile-first nearby messaging and field tools for teams working without internet access. Developer preview |
 | [SkillForge](https://github.com/austugal/skillforge) | Local-first desktop workflow recorder that turns screen evidence into reviewed agent skills. Developer preview |
