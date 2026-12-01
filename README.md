@@ -17,6 +17,24 @@ I’m a technology and digital transformation manager with an international back
 
 Hospitality technology is a core part of my background. I’ve worked with Oracle Hospitality systems, including OPERA Cloud, OPERA 5, Fidelio, MICROS POS and Simphony, as well as Infor HMS, Hilton OnQ, Bluvista, Hilstar and MARSHA. My experience spans PMS/POS, payments, finance and reporting; integrations and data mapping across CRM, revenue-management and booking-engine platforms; and hotel IT, infrastructure, key-card encoders, ID scanners, in-room technology and multimedia systems.
 
+## Selected work
+
+Hotel technology projects delivered across EMEA.
+
+| Brand | Country | Work |
+| --- | --- | --- |
+| Hyatt | Spain | OPERA 5 to OPERA Cloud migration pilot: onsite training and fiscal setup |
+| Rosewood | United Kingdom | OPERA 5 to OPERA Cloud migration |
+| Corinthia | Malta and Czech Republic | OPERA 5 to OPERA Cloud migration and property delivery |
+| Hilton | Portugal | OPERA 5 configuration and Portuguese fiscal setup |
+| Marriott | Czech Republic | OPERA 5 configuration |
+| Kempinski | Lebanon | Post go-live hypercare |
+| IHG | Angola | OPERA Cloud fiscal configuration |
+
+Before technology, a decade in hotel operations in Melbourne, including six years as Hotel Duty Manager at Crown Towers and Crown Metropol.
+
+Brand names describe past project work. They do not imply endorsement.
+
 ## Projects you can explore
 
 | Project | What it does |
