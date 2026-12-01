@@ -1,3 +1,5 @@
+![Austugal Control: hotel requests, approvals and execution in one local workflow engine. Python API, SQLite storage, scoped agent access and automated tests on synthetic hotel data.](assets/austugal-control-banner.svg)
+
 # Austugal Control
 
 A working local application for coordinating hotel requests, approvals and execution. It includes a Python HTTP API, persistent SQLite storage and a responsive operator interface. No Python packages, frontend framework, cloud account or AI key are required to run the included workflows.
