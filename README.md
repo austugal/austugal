@@ -1,4 +1,4 @@
-![A robot writes austugal and "In AI we trust"](assets/profile-robot.gif?v=cac445b6)
+![Animated knowledge graph linking Tiago Fitas to hospitality technology, consulting and delivery, AI and automation, hotel operations and systems integration](assets/profile-graph.svg)
 
 # Tiago Fitas
 
