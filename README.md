@@ -1,6 +1,6 @@
 ![A robot writes austugal and "In AI we trust"](assets/profile-robot.gif?v=cac445b6)
 
-# austugal
+# Tiago Fitas
 
 **AI & Automation | Python & SQL | Enterprise Systems | Digital Transformation**
 
@@ -15,17 +15,20 @@ I’m a technology and digital transformation manager with an international back
 - **Web & integration:** HTML, CSS, JavaScript, REST APIs, data mapping and connected systems.
 - **Enterprise delivery:** requirements, configuration, migration, testing, training and service delivery.
 
-Hospitality technology is a core part of my background. I’ve worked with Oracle Hospitality systems—including OPERA Cloud, OPERA 5, Fidelio, MICROS POS and Simphony—as well as Infor HMS, Hilton OnQ, Bluvista, Hilstar and MARSHA. My experience spans PMS/POS, payments, finance and reporting; integrations and data mapping across CRM, revenue-management and booking-engine platforms; and hotel IT, infrastructure, key-card encoders, ID scanners, in-room technology and multimedia systems.
+Hospitality technology is a core part of my background. I’ve worked with Oracle Hospitality systems, including OPERA Cloud, OPERA 5, Fidelio, MICROS POS and Simphony, as well as Infor HMS, Hilton OnQ, Bluvista, Hilstar and MARSHA. My experience spans PMS/POS, payments, finance and reporting; integrations and data mapping across CRM, revenue-management and booking-engine platforms; and hotel IT, infrastructure, key-card encoders, ID scanners, in-room technology and multimedia systems.
 
 ## Projects you can explore
 
 | Project | What it does |
 | --- | --- |
+| [OPERA Cloud community skill](https://github.com/austugal/opera-cloud-community-skill) | Unofficial, version-aware OPERA Cloud, OPERA 5 and OHIP reference skill for AI assistants, with a source-verification workflow |
+| [OC Practice · OPERA Cloud Reference Library](https://opera-cloud-practice.pages.dev/) | An independent hospitality technology reference library |
 | [Austugal Control](hospitality-control/) | Hotel workflow application with approvals, persistent state, scoped agent access and automated tests |
+| [Lantern Comms](https://github.com/austugal/lantern) | Mobile-first nearby messaging and field tools for teams working without internet access. Developer preview |
+| [SkillForge](https://github.com/austugal/skillforge) | Local-first desktop workflow recorder that turns screen evidence into reviewed agent skills. Developer preview |
 | [PocketBrain](https://austugal.github.io/pocketbrain/) · [source](https://github.com/austugal/pocketbrain) | Import and search notes, explore connections and practise recall in your browser |
 | [Shipwrecks](https://austugal.github.io/shipwrecks/) · [source](https://github.com/austugal/shipwrecks) | Explore maritime history through an interactive map |
 | [Savor Atlas](https://savor-atlas.pages.dev/) · [showcase](https://github.com/austugal/savor-atlas) | Interactive cooking and recipe discovery |
-| [OC Practice · OPERA Cloud Reference Library](https://opera-cloud-practice.pages.dev/) | An independent hospitality technology reference library |
 | [OzPetOutings · Microsoft Apps](https://apps.microsoft.com/search/publisher?name=OzPetOutings&hl=en-US&gl=PT) | Browse my apps on the Microsoft Store |
 
 I value readable code, clear documentation, traceable sources and tools people can actually use. Project documentation distinguishes working features, experiments and future plans.
