@@ -1,4 +1,4 @@
-![Animated knowledge map of Tiago Fitas: hospitality technology, consulting and delivery, hotel operations, systems integration, AI and automation](assets/profile-graph-v6.svg)
+![Animated isometric knowledge engine of Tiago Fitas: a central core wired to five modules for hospitality technology, consulting and delivery, hotel operations, systems integration, AI and automation](assets/profile-graph-v7.svg)
 
 # Tiago Fitas
 
