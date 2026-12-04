@@ -4,7 +4,9 @@
 
 **Technology & Transformation Manager | Oracle Hospitality, enterprise integrations & AI automation**
 
-I have more than 20 years of experience across hospitality operations and technology. I spent a decade in hotel operations in Melbourne, including six years as a Hotel Duty Manager. Over the past seven-plus years, I’ve delivered enterprise software across EMEA, Australia and New Zealand. I know what a system change has to get right at the front desk, in Finance and during night audit.
+I have more than 20 years of experience across hospitality operations and technology. I worked in Portugal, the UK and the US, and spent several years in cruise hospitality around the world. I then spent a decade in hotel operations in Australia, including six years as a Hotel Duty Manager, before returning to Portugal.
+
+Over the past seven-plus years, I’ve delivered enterprise software across EMEA, Australia and New Zealand. My operations background informs how I approach a system change: it has to work at the front desk, in Finance and during night audit.
 
 My focus is Oracle Hospitality: OPERA Cloud and OPERA 5 implementations and migrations, integrations through OHIP, OXI and IFC8, and fiscal configuration for Portugal and Spain. I work across discovery, configuration, testing, training, go-live and support, with particular attention to how reservations, payments and reporting reconcile across systems.
 
@@ -44,8 +46,6 @@ A sample from many hotel technology implementations and migrations, delivered on
 | Marriott | Czech Republic | OPERA 5 configuration |
 | Kempinski | Lebanon | Post go-live hypercare |
 | IHG | Angola | OPERA Cloud fiscal configuration |
-
-Before technology, a decade in hotel operations in Melbourne, including six years as Hotel Duty Manager at Crown Towers and Crown Metropol.
 
 Brand names describe past project work. They do not imply endorsement.
 
