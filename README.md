@@ -2,9 +2,13 @@
 
 # Tiago Fitas
 
-**Technology & Transformation Manager | Hospitality systems, integrations & AI automation**
+**Technology & Transformation Manager | Oracle Hospitality, enterprise integrations & AI automation**
 
-I spent a decade in hotel operations in Melbourne before moving into enterprise software delivery. Now I build tools for the work hotel teams have to get right every day: reconciling exports, handing over unresolved work, and checking how a system behaves before changing it.
+I have more than 20 years of experience across hospitality operations and technology. I spent a decade in hotel operations in Melbourne, including six years as a Hotel Duty Manager. Over the past seven-plus years, I’ve delivered enterprise software across EMEA, Australia and New Zealand. I know what a system change has to get right at the front desk, in Finance and during night audit.
+
+My focus is Oracle Hospitality: OPERA Cloud and OPERA 5 implementations and migrations, integrations through OHIP, OXI and IFC8, and fiscal configuration for Portugal and Spain. I work across discovery, configuration, testing, training, go-live and support, with particular attention to how reservations, payments and reporting reconcile across systems.
+
+On GitHub, I build and test practical tools for those same problems. Crosscheck compares system exports. Austugal Control gives unresolved exceptions an owner at shift handover. My OPERA Cloud community skill helps AI assistants find the right documentation for the deployed release and distinguish verified guidance from what still needs checking.
 
 [Try Crosscheck](https://austugal.github.io/crosscheck/) · [Explore the OPERA Cloud skill](https://github.com/austugal/opera-cloud-community-skill#common-use-cases) · [LinkedIn](https://www.linkedin.com/in/tiagofitas76/)
 
