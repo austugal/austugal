@@ -4,7 +4,7 @@
 
 **Technology & Transformation Manager | Oracle Hospitality, enterprise integrations & AI automation**
 
-I have more than 20 years of experience across international hospitality and technology. My career has taken me through Portugal, the UK, the US and Australia. I spent several years in guest services and operations with Princess Cruises on international itineraries, then a decade in Australian hotel operations, including six years as a Hotel Duty Manager. I’m now based back in Portugal.
+I have 20+ years of experience across international hospitality and technology. My career has taken me through Portugal, the UK, the US, Australia and beyond. I spent several years in hotel purser services and operations with Princess Cruises on international itineraries, then a decade in Australia across luxury hotels and casino operations. I’m now based in Portugal, with enterprise software delivery experience across EMEA and ANZ.
 
 I moved into enterprise software delivery in 2020 with Infor CloudSuite HMS, working with hospitality teams across Australia and New Zealand. In Portugal, I went on to lead OPERA Cloud implementations and OPERA 5 migrations for hotels across EMEA. My work covers configuration, integrations through IFC8, OHIP and OXI, fiscal setup for Portugal and Spain, testing, training, go-live and support. I pay particular attention to how bookings, payments and reports reconcile across systems.
 
