@@ -4,11 +4,7 @@
 
 **Technology & Transformation Manager | Oracle Hospitality, enterprise integrations & AI automation**
 
-I have 20+ years of experience across international hospitality and technology. My career has taken me through Portugal, the UK, the US, Australia and beyond. I spent several years in hotel purser services and operations with Princess Cruises on international itineraries, then a decade in Australia across luxury hotels and casino operations. I’m now based in Portugal, with enterprise software delivery experience across EMEA and ANZ.
-
-I moved into enterprise software delivery in 2020 with Infor CloudSuite HMS, working with hospitality teams across Australia and New Zealand. In Portugal, I went on to lead OPERA Cloud implementations and OPERA 5 migrations for hotels across EMEA. My work covers configuration, integrations through IFC8, OHIP and OXI, fiscal setup for Portugal and Spain, testing, training, go-live and support. I pay particular attention to how bookings, payments and reports reconcile across systems.
-
-On GitHub, I build tools that address problems I’ve seen in operations and delivery. Crosscheck compares system exports. Austugal Control gives unresolved exceptions an owner at shift handover. My OPERA Cloud community skill brings the same approach to AI: check the deployed release, cite the source, and flag what still needs verification.
+I’m a Technology & Transformation Manager with 20+ years across international hospitality and technology. I started in cruise and luxury hotel operations, then moved into enterprise software delivery. Today I focus on Oracle Hospitality, systems integration, and practical automation.
 
 [Try Crosscheck](https://austugal.github.io/crosscheck/) · [Explore the OPERA Cloud skill](https://github.com/austugal/opera-cloud-community-skill#common-use-cases) · [LinkedIn](https://www.linkedin.com/in/tiagofitas76/)
 
