@@ -1,4 +1,4 @@
-![Animated knowledge graph linking Tiago Fitas to hospitality technology, consulting and transformation delivery, AI and automation, hotel operations and systems integration](assets/profile-graph-v4.svg)
+![Animated knowledge map of Tiago Fitas: hospitality technology, consulting and delivery, hotel operations, systems integration, AI and automation](assets/profile-graph-v5.svg)
 
 # Tiago Fitas
 
