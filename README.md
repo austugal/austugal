@@ -2,13 +2,11 @@
 
 # Tiago Fitas
 
-**Technology & Transformation Manager | Oracle Hospitality, enterprise integrations & AI automation**
+**Technology & Transformation Manager | Hospitality Tech, Software & AI**
 
-I advise international hotel groups and independent hotels on how to improve their operations and the systems they rely on. I assess how teams work today, lead workshops with business and technology stakeholders, and turn their priorities into solution options, recommendations and delivery plans.
+Hospitality technology is my core. I have 20+ years across international hospitality and technology, from hotel operations to enterprise software delivery. My work spans Hospitality Technology, Infor Hospitality and Oracle Hospitality ecosystems, with a focus on Oracle Hospitality PMS and systems integration.
 
-I have 20+ years across international travel, hospitality and technology. I started in cruise operations, spent a decade in Australian hotel operations, and have more than six years of experience in consulting and enterprise software delivery across EMEA and ANZ.
-
-I’ve delivered OPERA Cloud implementations, migrations from OPERA 5, systems integrations and fiscal configuration for well-known international hotel chains and luxury properties. I also build and test AI and automation prototypes for hotel workflows.
+Beyond hospitality, I build tools and software, automate workflows, orchestrate and design collaborative AI agent Teams. I also make interactive projects that give me room to experiment with design, storytelling and code.
 
 [Try Crosscheck](https://austugal.github.io/crosscheck/) · [Explore the OPERA Cloud skill](https://github.com/austugal/opera-cloud-community-skill#common-use-cases) · [LinkedIn](https://www.linkedin.com/in/tiagofitas76/)
 
