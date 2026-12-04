@@ -4,13 +4,11 @@
 
 **Technology & Transformation Manager | Oracle Hospitality, enterprise integrations & AI automation**
 
-I have more than 20 years of experience across hospitality operations and technology. I worked in Portugal, the UK and the US, and spent several years in cruise hospitality around the world. I then spent a decade in hotel operations in Australia, including six years as a Hotel Duty Manager, before returning to Portugal.
+I have more than 20 years of experience across international hospitality and technology. My career has taken me through Portugal, the UK, the US and Australia. I spent several years in guest services and operations with Princess Cruises on international itineraries, then a decade in Australian hotel operations, including six years as a Hotel Duty Manager. I’m now based back in Portugal.
 
-Over the past seven-plus years, I’ve delivered enterprise software across EMEA, Australia and New Zealand. My operations background informs how I approach a system change: it has to work at the front desk, in Finance and during night audit.
+I moved into enterprise software delivery in 2020 with Infor CloudSuite HMS, working with hospitality teams across Australia and New Zealand. In Portugal, I went on to lead OPERA Cloud implementations and OPERA 5 migrations for hotels across EMEA. My work covers configuration, integrations through IFC8, OHIP and OXI, fiscal setup for Portugal and Spain, testing, training, go-live and support. I pay particular attention to how bookings, payments and reports reconcile across systems.
 
-My focus is Oracle Hospitality: OPERA Cloud and OPERA 5 implementations and migrations, integrations through OHIP, OXI and IFC8, and fiscal configuration for Portugal and Spain. I work across discovery, configuration, testing, training, go-live and support, with particular attention to how reservations, payments and reporting reconcile across systems.
-
-On GitHub, I build and test practical tools for those same problems. Crosscheck compares system exports. Austugal Control gives unresolved exceptions an owner at shift handover. My OPERA Cloud community skill helps AI assistants find the right documentation for the deployed release and distinguish verified guidance from what still needs checking.
+On GitHub, I build tools that address problems I’ve seen in operations and delivery. Crosscheck compares system exports. Austugal Control gives unresolved exceptions an owner at shift handover. My OPERA Cloud community skill brings the same approach to AI: check the deployed release, cite the source, and flag what still needs verification.
 
 [Try Crosscheck](https://austugal.github.io/crosscheck/) · [Explore the OPERA Cloud skill](https://github.com/austugal/opera-cloud-community-skill#common-use-cases) · [LinkedIn](https://www.linkedin.com/in/tiagofitas76/)
 
