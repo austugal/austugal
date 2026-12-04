@@ -4,7 +4,11 @@
 
 **Technology & Transformation Manager | Oracle Hospitality, enterprise integrations & AI automation**
 
-I’m a Technology & Transformation Manager with 20+ years across international hospitality and technology. I started in cruise and luxury hotel operations, then moved into enterprise software delivery. Today I focus on Oracle Hospitality, systems integration, and practical automation.
+I advise international hotel groups and independent hotels on how to improve their operations and the systems they rely on. I assess how teams work today, lead workshops with business and technology stakeholders, and turn their priorities into solution options, recommendations and delivery plans.
+
+I have 20+ years across international travel, hospitality and technology. I started in cruise operations, spent a decade in Australian hotel operations, and have more than six years of experience in consulting and enterprise software delivery across EMEA and ANZ.
+
+I’ve delivered OPERA Cloud implementations, migrations from OPERA 5, systems integrations and fiscal configuration for well-known international hotel chains and luxury properties. I also build and test AI and automation prototypes for hotel workflows.
 
 [Try Crosscheck](https://austugal.github.io/crosscheck/) · [Explore the OPERA Cloud skill](https://github.com/austugal/opera-cloud-community-skill#common-use-cases) · [LinkedIn](https://www.linkedin.com/in/tiagofitas76/)
 
