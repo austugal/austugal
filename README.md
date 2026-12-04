@@ -49,6 +49,7 @@ Brand names describe past project work. They do not imply endorsement.
 
 | Project | What it does |
 | --- | --- |
+| [Release Radar](tools/release-radar/) | Read-only Python report for recent GitHub Actions runs across Lantern, Crosscheck and the OPERA Cloud community skill |
 | [Lantern Comms](https://github.com/austugal/lantern) | Mobile-first nearby messaging and field tools for teams working without internet access. Developer preview |
 | [SkillForge](https://github.com/austugal/skillforge) | Local-first desktop workflow recorder that turns screen evidence into reviewed agent skills. Developer preview |
 | [PocketBrain](https://austugal.github.io/pocketbrain/) · [source](https://github.com/austugal/pocketbrain) | Import and search notes, explore connections and practise recall in your browser |
