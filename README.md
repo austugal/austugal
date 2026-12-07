@@ -12,6 +12,8 @@ I speak Portuguese, English, Spanish, French and Italian. Six languages if you c
 
 I’ve worked in some of the most demanding settings in hospitality: luxury hotels, casinos and international cruise ships, where discreet VIP service and quick decisions were part of the job. In enterprise technology, I’ve worked with software vendors and ERP development teams to translate what operations teams need into system configurations, integrations and rollout plans.
 
+Cruise purser operations gave me firsthand travel and tourism experience, from embarkation and passenger service to onboard accounts. Hotels, casinos and resorts gave me exposure to retail through on-site sales, POS and payments. I bring that perspective to technology projects, assessing operations with business teams and turning their needs into rollout plans.
+
 [Try Crosscheck](https://austugal.github.io/crosscheck/) · [Explore the OPERA Cloud skill](https://github.com/austugal/opera-cloud-community-skill#common-use-cases)
 
 ## Featured projects
