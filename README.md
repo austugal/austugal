@@ -28,7 +28,7 @@ I’ve worked in some of the most demanding settings in hospitality: luxury hote
 
 - **Hotel systems, reservations & events:** OPERA Cloud, OPERA 5, Fidelio, Infor CloudSuite HMS, OPERA Sales & Event Management, Hilton OnQ and Hilstar, MARSHA, and Bluvista.
 - **POS, distribution & integrations:** MICROS and Simphony; OHIP, OWS, OXI, IFC8 and OPI; data mapping and integrations across channel managers, booking engines, revenue management, CRM and back-office systems.
-- **Finance, reporting & fiscal localisation:** payments, Reporting & Analytics, BI Publisher and SQL; hotel-system configuration for country-specific fiscal requirements in Portugal, Spain, Australia, France, the UK and the US, including SAF-T (Portugal) and SII (Spain).
+- **Finance, reporting & fiscal localisation:** payments, Reporting & Analytics, BI Publisher and SQL; hotel-system configuration for country-specific fiscal requirements in Portugal, Spain, Australia, France, the UK and the US. Examples: Portugal SAF-T (`PT_SAFT_104`); Spain SII (`ES_SII` in R&A); France Daily Archive (`DAILY_ARCHIVE`, `DAILY_ARCHIVE_DAY`); Australia GST tax invoices and reporting; UK VAT invoices and reporting; US state and local sales and lodging tax reporting.
 - **Hotel IT & property technology:** infrastructure, key-card encoders, ID scanners, in-room technology and multimedia systems.
 - **Enterprise delivery:** process assessment, requirements, configuration, migration, testing, training, go-live, hypercare and service delivery.
 - **AI, automation & software:** knowledge assistants, collaborative AI agent teams, workflow automation and practical prototypes. I use Python and SQL for scripting, data analysis and validation, and HTML, CSS and JavaScript for web tools.
