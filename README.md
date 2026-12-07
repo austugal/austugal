@@ -45,6 +45,7 @@ Examples from my hospitality technology portfolio, including current transformat
 | Current hospitality transformation programme | Not disclosed | OPERA Cloud process and capability assessment; evaluation of integration and automation options; recommendations and delivery plans |
 | Hyatt | Spain | OPERA 5 to OPERA Cloud migration pilot: onsite training and fiscal setup |
 | Rosewood | United Kingdom | OPERA 5 to OPERA Cloud migration |
+| Rosewood Villa Magna | Madrid, Spain | OPERA 5 to OPERA Cloud migration and Spanish fiscal setup |
 | Corinthia | Malta and Czech Republic | OPERA 5 to OPERA Cloud migration and property delivery |
 | Hilton | Portugal | OPERA 5 configuration and Portuguese fiscal setup |
 | Marriott | Czech Republic | OPERA 5 configuration |
