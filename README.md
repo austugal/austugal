@@ -22,25 +22,28 @@ Beyond hospitality, I build tools and software, automate workflows, orchestrate 
 
 ## What I work with
 
-- **AI & automation:** knowledge assistants, workflow automation, AI-assisted development and practical prototypes.
-- **Python & SQL:** scripting, data queries, analysis, validation and repeatable operational tasks.
-- **Web & integration:** HTML, CSS, JavaScript, REST APIs, data mapping and connected systems.
-- **Enterprise delivery:** requirements, configuration, migration, testing, training and service delivery.
-
-Hospitality technology is a core part of my background. I’ve worked with Oracle Hospitality systems, including OPERA Cloud, OPERA 5, Fidelio, MICROS POS and Simphony, as well as Infor HMS, Hilton OnQ, Bluvista, Hilstar and MARSHA. My experience spans PMS/POS, payments, finance and reporting; integrations and data mapping across CRM, revenue-management and booking-engine platforms; and hotel IT, infrastructure, key-card encoders, ID scanners, in-room technology and multimedia systems.
+- **Hotel systems, reservations & events:** OPERA Cloud, OPERA 5, Fidelio, Infor CloudSuite HMS, OPERA Sales & Event Management, Hilton OnQ and Hilstar, MARSHA, and Bluvista.
+- **POS, distribution & integrations:** MICROS and Simphony; OHIP, OWS, OXI, IFC8 and OPI; data mapping and integrations across channel managers, booking engines, revenue management, CRM and back-office systems.
+- **Finance, reporting & fiscal localisation:** payments, Reporting & Analytics, BI Publisher and SQL; hotel-system configuration for country-specific fiscal requirements in Portugal, Spain, Australia, France, the UK and the US, including SAF-T (Portugal) and SII (Spain).
+- **Hotel IT & property technology:** infrastructure, key-card encoders, ID scanners, in-room technology and multimedia systems.
+- **Enterprise delivery:** process assessment, requirements, configuration, migration, testing, training, go-live, hypercare and service delivery.
+- **AI, automation & software:** knowledge assistants, collaborative AI agent teams, workflow automation and practical prototypes. I use Python and SQL for scripting, data analysis and validation, and HTML, CSS and JavaScript for web tools.
 
 ## Selected work
 
-A sample from many hotel technology implementations and migrations, delivered onsite and remotely across EMEA, Australia and New Zealand.
+Examples from my hospitality technology portfolio, including current transformation work and implementations delivered on site and remotely across EMEA, Australia and New Zealand.
 
-| Brand | Country | Work |
+| Brand / project | Location | Work |
 | --- | --- | --- |
+| Current hospitality transformation programme | Not disclosed | OPERA Cloud process and capability assessment; evaluation of integration and automation options; recommendations and delivery plans |
 | Hyatt | Spain | OPERA 5 to OPERA Cloud migration pilot: onsite training and fiscal setup |
 | Rosewood | United Kingdom | OPERA 5 to OPERA Cloud migration |
 | Corinthia | Malta and Czech Republic | OPERA 5 to OPERA Cloud migration and property delivery |
 | Hilton | Portugal | OPERA 5 configuration and Portuguese fiscal setup |
 | Marriott | Czech Republic | OPERA 5 configuration |
 | Kempinski | Lebanon | Post go-live hypercare |
+| Kempinski | Tel Aviv, Israel | On-site OPERA Cloud go-live support |
+| Next Hotel Melbourne | Melbourne, Australia | Infor HMS implementation |
 | IHG | Angola | OPERA Cloud fiscal configuration |
 
 Brand names describe past project work. They do not imply endorsement.
