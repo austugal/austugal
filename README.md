@@ -1,4 +1,4 @@
-![Animated isometric knowledge engine of Tiago Fitas: a central core wired to five modules for hospitality technology, consulting and delivery, hotel operations, systems integration, AI and automation](assets/profile-graph-v7.svg)
+![Animated isometric knowledge engine of Tiago Fitas: a central core wired to five modules for hospitality technology, consulting and delivery, hospitality and travel operations including cruise purser services and on-site retail exposure, systems integration, AI and automation](assets/profile-graph-v7.svg)
 
 <a name="tiago-fitas"></a>
 
