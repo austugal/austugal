@@ -21,6 +21,7 @@ I’ve worked in some of the most demanding settings in hospitality: luxury hote
 | **Crosscheck** | [Live demo](https://austugal.github.io/crosscheck/) · [Source and tests](https://github.com/austugal/crosscheck#test) | Compare synthetic PMS and channel-manager exports. Review missing, duplicate and mismatched records, then export the exceptions. Your files stay in the browser. |
 | **Austugal Control** | [Run the local demo](https://github.com/austugal/austugal-control#start-in-one-command) | Import Crosscheck exceptions into a shift handover. Assign an owner and carry unresolved items into the next shift. The demo uses synthetic data and does not connect to a live PMS. |
 | **OPERA Cloud community skill** | [Read the skill](https://github.com/austugal/opera-cloud-community-skill/blob/main/SKILL.md) · [Try the demo](https://github.com/austugal/opera-cloud-community-skill/blob/main/docs/demo-installation.md#demo) | Find release-aware guidance for OPERA Cloud, OPERA 5 and OHIP. The skill shows what the sources support and what to verify against your deployed release. Unofficial community project. |
+| **Lantern Comms** | [Developer preview](https://github.com/austugal/lantern/releases) · [Animated cutaway](https://github.com/austugal/lantern/blob/main/assets/lantern-architecture-cutaway.svg) | Exchange nearby messages, photos and voice notes without internet between two same-platform phones with both apps open. Separate desktop companion preview. |
 
 **Try the hotel workflow:** In Crosscheck, run the hotel sample and download the exceptions CSV. Then [import it in Austugal Control](https://github.com/austugal/austugal-control#hand-over-a-shift) and follow one exception from handover to resolution.
 
@@ -57,7 +58,6 @@ Brand names describe past project work. They do not imply endorsement.
 | Project | What it does |
 | --- | --- |
 | [Release Radar](tools/release-radar/) | Read-only Python report for recent GitHub Actions runs across Lantern, Crosscheck and the OPERA Cloud community skill |
-| [Lantern Comms](https://github.com/austugal/lantern) | Mobile-first nearby messaging and field tools for teams working without internet access. Developer preview |
 | [SkillForge](https://github.com/austugal/skillforge) | Local-first desktop workflow recorder that turns screen evidence into reviewed agent skills. Developer preview |
 | [PocketBrain](https://austugal.github.io/pocketbrain/) · [source](https://github.com/austugal/pocketbrain) | Import and search notes, explore connections and practise recall in your browser |
 | [Shipwrecks](https://austugal.github.io/shipwrecks/) · [source](https://github.com/austugal/shipwrecks) | Explore maritime history through an interactive map |
