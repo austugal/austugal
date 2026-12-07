@@ -4,9 +4,11 @@
 
 **Technology & Transformation Manager | Hospitality Tech, Software & AI**
 
-Hospitality technology is my core. I have 20+ years across international hospitality and technology, from hotel operations to enterprise software delivery. My work spans Hospitality Technology, Infor Hospitality and Oracle Hospitality ecosystems, with a focus on Oracle Hospitality PMS and systems integration.
+Hospitality technology is my core. I have 20+ years across international hospitality and technology, from cruise, casino and hotel operations to enterprise software delivery. Working aboard cruise ships and in casinos gave me first-hand exposure to travel and retail, and showed me how reservations, guest service, payments and on-site sales connect. My technology work spans Infor Hospitality and Oracle Hospitality, with a focus on OPERA Cloud and systems integration.
 
-Beyond hospitality, I build tools and software, automate workflows, orchestrate and design collaborative AI agent Teams. I also make interactive projects that give me room to experiment with design, storytelling and code.
+Beyond hospitality, I build software, automate workflows and design collaborative AI agent teams. I also make interactive projects that bring together design, storytelling and code.
+
+I speak Portuguese, English, Spanish, French and Italian. Six languages if you count speaking AI.
 
 [Try Crosscheck](https://austugal.github.io/crosscheck/) · [Explore the OPERA Cloud skill](https://github.com/austugal/opera-cloud-community-skill#common-use-cases)
 
