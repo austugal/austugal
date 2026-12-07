@@ -8,7 +8,7 @@ Hospitality technology is my core. I have 20+ years across international hospita
 
 Beyond hospitality, I build tools and software, automate workflows, orchestrate and design collaborative AI agent Teams. I also make interactive projects that give me room to experiment with design, storytelling and code.
 
-[Try Crosscheck](https://austugal.github.io/crosscheck/) · [Explore the OPERA Cloud skill](https://github.com/austugal/opera-cloud-community-skill#common-use-cases) · [LinkedIn](https://www.linkedin.com/in/tiagofitas76/)
+[Try Crosscheck](https://austugal.github.io/crosscheck/) · [Explore the OPERA Cloud skill](https://github.com/austugal/opera-cloud-community-skill#common-use-cases)
 
 ## Featured projects
 
@@ -61,6 +61,6 @@ I value readable code, clear documentation, traceable sources and tools people c
 
 **Austugal** is two words in one: Australia and Portugal, the two countries I call home.
 
-[LinkedIn](https://www.linkedin.com/in/tiagofitas76/) · [Public repositories](https://github.com/austugal?tab=repositories)
+[Public repositories](https://github.com/austugal?tab=repositories)
 
 Personal projects. No company representation or vendor endorsement.
