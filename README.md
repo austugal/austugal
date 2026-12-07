@@ -4,7 +4,7 @@
 
 **Technology & Transformation Manager | Hospitality Tech, Software & AI**
 
-Hospitality technology is my core. I have 20+ years across international hospitality and technology, from cruise, casino and hotel operations to enterprise software delivery. Working aboard cruise ships and in casinos gave me first-hand exposure to travel and retail, and showed me how reservations, guest service, payments and on-site sales connect. My technology work spans Infor Hospitality and Oracle Hospitality, with a focus on OPERA Cloud and systems integration.
+Hospitality technology is my core. I have 20+ years across international hospitality and technology, from cruise, casino and hotel operations to enterprise software delivery. My work aboard cruise ships and in casinos and resorts gave me first-hand exposure to travel, tourism and retail, and showed me how reservations, guest service, payments and on-site sales connect. My technology work spans Infor Hospitality and Oracle Hospitality, with a focus on OPERA Cloud and systems integration.
 
 Beyond hospitality, I build software, automate workflows and design collaborative AI agent teams. I also make interactive projects that bring together design, storytelling and code.
 
