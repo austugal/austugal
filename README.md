@@ -1,8 +1,8 @@
 ![Animated isometric knowledge engine of Tiago Fitas: a central core wired to five modules for hospitality technology, consulting and delivery, hotel operations, systems integration, AI and automation](assets/profile-graph-v7.svg)
 
-# Tiago Fitas
+<a name="tiago-fitas"></a>
 
-**Technology & Transformation Manager | Hospitality Tech, Software & AI**
+# Tiago Fitas | Technology & Transformation Manager | Hospitality Tech | AI & Automation
 
 Hospitality technology is my core. I have 20+ years across international hospitality and technology, from cruise, casino and hotel operations to enterprise software delivery. My work aboard cruise ships and in casinos and resorts gave me first-hand exposure to travel, tourism and retail, and showed me how reservations, guest service, payments and on-site sales connect. My technology work spans Infor Hospitality and Oracle Hospitality, with a focus on OPERA Cloud and systems integration. I’m a certified specialist.
 
