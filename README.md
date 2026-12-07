@@ -6,11 +6,11 @@
 
 Hospitality technology is my core. I have 20+ years across international hospitality and technology, from cruise, casino and hotel operations to enterprise software delivery. Working aboard cruise ships and in casinos gave me first-hand exposure to travel and retail, and showed me how reservations, guest service, payments and on-site sales connect. My technology work spans Infor Hospitality and Oracle Hospitality, with a focus on OPERA Cloud and systems integration.
 
-I’ve worked in some of the most demanding settings in hospitality: luxury hotels, casinos and international cruise ships, where discreet VIP service and quick decisions were part of the job. In enterprise technology, I’ve worked with software vendors and ERP development teams to translate what operations teams need into system configurations, integrations and rollout plans.
-
 Beyond hospitality, I build software, automate workflows and design collaborative AI agent teams. I also make interactive projects that bring together design, storytelling and code.
 
 I speak Portuguese, English, Spanish, French and Italian. Six languages if you count speaking AI.
+
+I’ve worked in some of the most demanding settings in hospitality: luxury hotels, casinos and international cruise ships, where discreet VIP service and quick decisions were part of the job. In enterprise technology, I’ve worked with software vendors and ERP development teams to translate what operations teams need into system configurations, integrations and rollout plans.
 
 [Try Crosscheck](https://austugal.github.io/crosscheck/) · [Explore the OPERA Cloud skill](https://github.com/austugal/opera-cloud-community-skill#common-use-cases)
 
